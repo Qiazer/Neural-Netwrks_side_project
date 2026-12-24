@@ -1,24 +1,29 @@
-//Surely with hardship comes ease {94:6} ;
-//The world rarely notices your efforts it only notices results ;
-#include <bits/stdc++.h>
-using namespace std;
+#include<iostream>
+#include<fstream>
+#include<sstream>
+#include<string>
+#include<vector>
+int main(){
+	std::ifstream file("TCS.NS");
 
-#define ll long long
-#define pb push_back
-#define all(x) (x).begin(), (x).end()
-#define mx  INT_MIN
-#define mn  INT_MAX
+	std::vector<double> days ,close;
+	std::string line;
+	std::getline(file,line);
 
-void solve() {
-    
-}
+	while(std::getline(file,line)){
+		if(line.empty()) continue;
 
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
+		std::stringstream ss(line);
+		std::string day ,price ;
+		std::getline(ss ,day,',');
+		std::getline(ss ,price,',');
 
-    int t = 1;
-    cin >> t;
-    while (t--) solve();
-    return 0;
+		days.push_back(std::stod(day));
+		close.push_back(std::stod(price));
+	}
+
+	std::cout << "Row read "<<days.size() <<'\n';
+	for(int i =0;i<days.size();i++){
+		std::cout << i << " " << close[i] <<'\n';
+	}
 }

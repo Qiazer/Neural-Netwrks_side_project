@@ -1,0 +1,11 @@
+#BASIC IDEA
+
+*a programe that can predict a stock price on the basis of 
+-> previous pricing history 
+-> current marcket trend
+-> company revenue 
+-> company current situation 
+-> marcket trend
+-> goverment bill
+-> import-export
+-> 
